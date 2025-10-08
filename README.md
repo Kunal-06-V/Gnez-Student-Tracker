@@ -1,5 +1,11 @@
 # 🌈✨ Digital Student Tracker: From Classes to Clubs, Hostels to Workshops 🚀  
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?logo=mysql&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
+
 > **A modern PHP + MySQL web app** that helps students keep track of attendance, activities, and campus life — all in one stylish dashboard.  
 > Made by Gen Z, for Gen Z. 💻🌟  
 
@@ -56,3 +62,27 @@ genz_site/
 ├── delete.php         # Remove student record
 ├── db_connect.php     # Database connection file
 └── genz_site.sql      # MySQL database export
+
+## Author
+**Kunal V. Varal**  
+TE CS – Mumbai University  
+
+## License
+This project is licensed under the **MIT License** – see the details below:
+
+MIT License
+
+Copyright (c) 2025 [Kunal V Varal]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+...
+
+## 🏁 Conclusion
+Digital Student Tracker simplifies campus life management by bringing together academic and extracurricular records into one unified system.  
+It’s simple, fast, and scalable — built for the modern student community. 🚀
+
