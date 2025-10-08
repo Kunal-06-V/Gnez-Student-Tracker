@@ -1,0 +1,47 @@
+/* style.css — soft gradient, rounded cards, playful */
+:root{
+  --card-bg: rgba(255,255,255,0.92);
+  --accent: #6C63FF;
+  --accent2: #00C2FF;
+  --muted: #666;
+}
+*{box-sizing:border-box;font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, Arial;}
+body{
+  margin:0;
+  min-height:100vh;
+  background: linear-gradient(135deg,#f6d365 0%,#fda085 100%);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:30px 10px;
+  color:#222;
+}
+.container{ width:100%; max-width:900px; }
+.top{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:18px; }
+.top h1{ margin:0; font-size:1.6rem; letter-spacing: -0.5px; }
+.nav-btn{ text-decoration:none; padding:10px 14px; background:linear-gradient(90deg,var(--accent),var(--accent2)); color:white; border-radius:10px; font-weight:600; box-shadow:0 6px 18px rgba(0,0,0,0.12); }
+main{ background: var(--card-bg); padding:18px; border-radius:16px; box-shadow: 0 6px 24px rgba(0,0,0,0.12); }
+
+/* form */
+.form-card{ display:grid; gap:12px; max-width:600px; }
+label{ font-size:0.9rem; color:var(--muted); }
+input[type="text"], input[type="email"]{
+  padding:12px; border-radius:10px; border:1px solid #eee; font-size:1rem; width:100%;
+}
+.btn {
+  padding:12px 18px; border-radius:12px; border:none; cursor:pointer; font-weight:700;
+  background:linear-gradient(90deg,var(--accent),var(--accent2)); color:white;
+  box-shadow:0 8px 18px rgba(108,99,255,0.2);
+}
+
+/* table */
+.table-wrap{ overflow-x:auto; margin-top:14px; }
+table{ width:100%; border-collapse:collapse; }
+th, td{ padding:12px 10px; text-align:left; border-bottom:1px solid #f0f0f0; }
+.actions a, .actions button{ margin-right:6px; padding:8px 10px; border-radius:8px; text-decoration:none; font-size:0.9rem; }
+.edit-btn{ background:#fff3d6; border:1px solid #ffdca8; }
+.delete-btn{ background:#ffdede; border:1px solid #ffb0b0; }
+
+/* footer */
+.foot{ margin-top:18px; text-align:center; color:var(--muted); font-size:0.9rem; }
+@media (max-width:480px){ .top{flex-direction:column; align-items:flex-start;} }
